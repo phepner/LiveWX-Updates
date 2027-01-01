@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.6-alpha",
-  "versionCode": 17,
-  "sha256": "cdf8004fe80c9748cc4fa2bb49d9739d7fda8b7ce283d23e0c10f08262d67349",
-  "size": 67040,
+  "versionName": "0.2.7-alpha",
+  "versionCode": 18,
+  "sha256": "9357d1eefb1c17d4e96ff9cf6dd910d19e776a85185974eee6fec7fcbb4d98c0",
+  "size": 72844,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Keep the temperature scale identical when toggling Air Temp and Feels Like. One rounded shared scale covers both live readings and both historical series. Give all three sets of five history needles a clearer age fade, oldest faintest and newest brightest. Pressure and humidity scales, rain and live wind are unchanged."
+  "notes": "Add a compact 23 dp sunrise, sunset and moon-phase strip with a split-horizon sun and illuminated moon disc. Compute approximate solar times in the weather station timezone from existing WeatherLink station metadata; cache the coordinates privately, no additional requests or GPS permission. Show sun times as unavailable until a matched site is known. Add a sixth hourly history needle and use each gauge\u2019s live hue (blue temperature, green humidity, amber pressure), fading and shortening older needles."
 }
