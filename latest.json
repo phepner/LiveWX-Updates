@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.0-alpha",
-  "versionCode": 11,
-  "sha256": "e91547e23064ffdabd450312e2b7a6261b510277e29f4fd5ed09afdd1bfa4214",
-  "size": 57848,
+  "versionName": "0.2.1-alpha",
+  "versionCode": 12,
+  "sha256": "b507c9294e8256d1d0973b9d1e8247f5e2bc2bef42a980d710e4673df0996fc0",
+  "size": 59492,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Keep the receiver connection and high-resolution wind logging active when switching apps using a user-visible connected-device foreground service. Exit or the notification Stop monitoring action releases the service. Restore the original 5-minute, 15-minute, 1-hour and 24-hour wind roses, with archive averages filling gaps and no average-only dot."
+  "notes": "Tap any compact gauge to swap it with the large instrument. Preserve the order across restarts, and keep a compact wind rose and live needle when wind is in a small slot. Only wind uses the rapid UDP readings; rain, temperature, humidity and pressure use HTTP observations and redraw only when their displayed values change."
 }
