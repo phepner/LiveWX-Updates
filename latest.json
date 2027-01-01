@@ -1,8 +1,8 @@
 {
-  "versionName": "0.1.9-alpha",
-  "versionCode": 10,
-  "sha256": "b34d31efbcaa463324803f53a99157b2ca2979d6dc9c3245f4b206f76a8bbee0",
-  "size": 54396,
+  "versionName": "0.2.0-alpha",
+  "versionCode": 11,
+  "sha256": "e91547e23064ffdabd450312e2b7a6261b510277e29f4fd5ed09afdd1bfa4214",
+  "size": 57848,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Improve live wind reliability: independent UDP receive thread, earlier broadcast subscription and accelerated retry if live packets are missing, remember successful HTTP transport, hold Wi-Fi multicast lock while connected, and expose broadcast/packet diagnostics. HTTP fallback is labeled accurately. History and visual design are unchanged."
+  "notes": "Keep the receiver connection and high-resolution wind logging active when switching apps using a user-visible connected-device foreground service. Exit or the notification Stop monitoring action releases the service. Restore the original 5-minute, 15-minute, 1-hour and 24-hour wind roses, with archive averages filling gaps and no average-only dot."
 }
