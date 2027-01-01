@@ -1,8 +1,8 @@
 {
-  "versionName": "0.1.6-alpha",
-  "versionCode": 7,
-  "sha256": "802687dcd41f98a15d34060f4773cd7084a072bc5445a7675593c3fde4411fed",
-  "size": 41200,
+  "versionName": "0.1.7-alpha",
+  "versionCode": 8,
+  "sha256": "d1bd2b3595ae809c0d64e3d8ec49afca294d589367c4179efaead140520f0b63",
+  "size": 49936,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Test release for the automatic update-available notification on startup. No changes to weather collection, app functionality, or saved data."
+  "notes": "Optional WeatherLink Cloud archive history. Save API credentials encrypted on device, match receiver and transmitter automatically, fetch up to 24 hours, and fill gaps in local wind history with interval-average speed and prevailing direction. Dotted sectors identify archive contribution. Live receiver polling is unchanged."
 }
