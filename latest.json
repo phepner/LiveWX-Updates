@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.16-alpha",
-  "versionCode": 27,
-  "sha256": "d877f39aa6438dbd2bfb6e7397fbe66db1cd97beb9f4c61408c27f8c5549a6ab",
-  "size": 93440,
+  "versionName": "0.2.17-alpha",
+  "versionCode": 28,
+  "sha256": "28e01b1bc9eb24e0733327fff7edc0d850eeed4cecda31314b1693e802d5ddd1",
+  "size": 93960,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Improve NWS airport observations, including KSAW: prefer sea-level pressure, then the explicitly reported METAR altimeter, then reported barometer, with clear labels and consistent pressure-history references. Read reported hourly and longer precipitation totals and traces from structured observations or explicit METAR remarks. When a precipitation amount is missing, display the reported condition without inventing a zero."
+  "notes": "Explicitly label unavailable current readings as Not reported across all five analog gauges and secondary values, in both Local and NOAA modes. Display Waiting before an observation arrives, Calm for a directionless zero-speed wind, and real zero values or reported precipitation traces unchanged. Use subdued, fitted missing-value labels without shrinking valid large wind numbers."
 }
