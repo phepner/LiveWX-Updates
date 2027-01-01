@@ -1,8 +1,8 @@
 {
-  "versionName": "0.1.8-alpha",
-  "versionCode": 9,
-  "sha256": "701c992cbfa0c39cff2633cd43bb1a67d4e8b48c17558f7049a102609751bce9",
-  "size": 53024,
+  "versionName": "0.1.9-alpha",
+  "versionCode": 10,
+  "sha256": "b34d31efbcaa463324803f53a99157b2ca2979d6dc9c3245f4b206f76a8bbee0",
+  "size": 54396,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Use Davis receiver-calculated 1-, 2-, and 10-minute wind averages directly, shown as a blue average marker independently of the live needle. For 1 hour and 24 hours, show the available archive summaries directly (local sample fallback if unavailable). Avoid querying local history when displaying short-term averages. Store the last matched WeatherLink archive on the phone for immediate reuse while refreshing."
+  "notes": "Improve live wind reliability: independent UDP receive thread, earlier broadcast subscription and accelerated retry if live packets are missing, remember successful HTTP transport, hold Wi-Fi multicast lock while connected, and expose broadcast/packet diagnostics. HTTP fallback is labeled accurately. History and visual design are unchanged."
 }
