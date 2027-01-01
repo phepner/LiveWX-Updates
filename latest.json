@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.17-alpha",
-  "versionCode": 28,
-  "sha256": "28e01b1bc9eb24e0733327fff7edc0d850eeed4cecda31314b1693e802d5ddd1",
-  "size": 93960,
+  "versionName": "0.2.18-alpha",
+  "versionCode": 29,
+  "sha256": "ba3819faa8ca3878b629d7b5d823e66a8db7121e0a8cebc316772e6bfd900ebd",
+  "size": 94020,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Explicitly label unavailable current readings as Not reported across all five analog gauges and secondary values, in both Local and NOAA modes. Display Waiting before an observation arrives, Calm for a directionless zero-speed wind, and real zero values or reported precipitation traces unchanged. Use subdued, fitted missing-value labels without shrinking valid large wind numbers."
+  "notes": "Replace the visible named moon phase with its rounded illuminated percentage and waxing/waning direction, such as Waxing 32%. Keep the small moon graphic, astronomical calculation, sunrise/sunset and header layout unchanged. Retain the full named phase in accessibility descriptions."
 }
