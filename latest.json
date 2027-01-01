@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.15-alpha",
-  "versionCode": 26,
-  "sha256": "9432fe929ff116b9e216d1cdc2776e76aa58ae1c1ec6b5203cd2a6f91fb79ecb",
-  "size": 90920,
+  "versionName": "0.2.16-alpha",
+  "versionCode": 27,
+  "sha256": "d877f39aa6438dbd2bfb6e7397fbe66db1cd97beb9f4c61408c27f8c5549a6ab",
+  "size": 93440,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Add a nearby NWS station picker with station names, IDs, approximate distances and nearest-first ordering. Choose a station or automatic selection, retain manual ID entry, and remember the selection. Cache the public directory for 30 minutes and request observations only for the chosen station."
+  "notes": "Improve NWS airport observations, including KSAW: prefer sea-level pressure, then the explicitly reported METAR altimeter, then reported barometer, with clear labels and consistent pressure-history references. Read reported hourly and longer precipitation totals and traces from structured observations or explicit METAR remarks. When a precipitation amount is missing, display the reported condition without inventing a zero."
 }
