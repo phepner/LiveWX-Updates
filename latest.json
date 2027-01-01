@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.9-alpha",
-  "versionCode": 20,
-  "sha256": "9271e8f1efb5fec85668d2f742b5cd13cd15981b80884159647ca9d06fa3266a",
-  "size": 74540,
+  "versionName": "0.2.10-alpha",
+  "versionCode": 21,
+  "sha256": "9bb4d885e67a7af410e6567ff26298f588849c4c62701d1b6efa996087c86997",
+  "size": 75508,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Fit the dashboard on one screen without scrolling: two-line header, stacked sunrise/sunset and moon phase with waxing/waning labels, one large instrument and four evenly sized compact instruments. Adapt the layout in landscape. Move wind coverage, cloud archive status and hourly gauge history into a live History details menu dialog; station setup and connection diagnostics remain available in the menu. Keep all gauge swapping, live readings and settings intact."
+  "notes": "Use a shared adaptive wind rose scale across 5 min, 15 min, 1 hr and 24 hr. Determine the maximum valid wind speed from the last 24 hours of local observations and available cloud archive averages; choose five equal speed bands with headroom above the peak. Cache the common peak for a minute, expand for new higher readings, retain the scale during period changes and label the dynamic ring boundaries. The live direction needle is unchanged."
 }
