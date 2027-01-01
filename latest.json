@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.8-alpha",
-  "versionCode": 19,
-  "sha256": "bb87b4f935b8ab0fd47b6d1d4da662cf3662ec710071266af7292b30a7a89f61",
-  "size": 73108,
+  "versionName": "0.2.9-alpha",
+  "versionCode": 20,
+  "sha256": "9271e8f1efb5fec85668d2f742b5cd13cd15981b80884159647ca9d06fa3266a",
+  "size": 74540,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Move the four compact time-period buttons inside the large wind instrument only. The small wind instrument shows its selected period and retains the same rose data. Remember the selected wind history period across gauge swaps and app restarts. Remove the separate time-period bar to save space."
+  "notes": "Fit the dashboard on one screen without scrolling: two-line header, stacked sunrise/sunset and moon phase with waxing/waning labels, one large instrument and four evenly sized compact instruments. Adapt the layout in landscape. Move wind coverage, cloud archive status and hourly gauge history into a live History details menu dialog; station setup and connection diagnostics remain available in the menu. Keep all gauge swapping, live readings and settings intact."
 }
