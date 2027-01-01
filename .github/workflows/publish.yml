@@ -1,0 +1,38 @@
+name: Publish verified Android release
+on:
+  push:
+    branches: [main]
+    paths: ['latest.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: release-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify binary and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version=$(python -c 'import json;print(json.load(open("latest.json"))["versionName"])')
+          tag="v$version"
+          python - <<'PY'
+          import hashlib,json,pathlib,re
+          data=json.load(open("latest.json"))
+          assert re.fullmatch(r"\d+\.\d+\.\d+(?:-[A-Za-z0-9.-]+)?",data["versionName"])
+          apk=pathlib.Path("releases")/("v"+data["versionName"])/"LiveWX.apk"
+          assert apk.stat().st_size==data["size"]
+          assert hashlib.sha256(apk.read_bytes()).hexdigest()==data["sha256"]
+          pathlib.Path("release-notes.txt").write_text(data.get("notes","LiveWX Android update"))
+          pathlib.Path("LiveWX.apk.sha256").write_text(data["sha256"]+"  LiveWX.apk\n")
+          PY
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release $tag already published"; exit 0
+          fi
+          gh release create "$tag" "releases/$tag/LiveWX.apk" LiveWX.apk.sha256 latest.json --target "$GITHUB_SHA" --title "LiveWX $version" --notes-file release-notes.txt --prerelease

@@ -1,0 +1,8 @@
+{
+  "versionName": "0.1.2-alpha",
+  "versionCode": 3,
+  "sha256": "63675935da2d29dc98afe0279dd4a69c6d74459a75cc75e99396655d1c61383c",
+  "size": 37696,
+  "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
+  "notes": "First permanently signed release. Adds in-app update checks with verified APK download, signature verification, Android installer integration, and a public binary-only update feed. WeatherLink connection logic is unchanged."
+}
