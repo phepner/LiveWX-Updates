@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.3-alpha",
-  "versionCode": 14,
-  "sha256": "f5948d9b850481b09bbdc764765c00ad9b3225521a4d967fd3bd2b9ec6f3bae1",
-  "size": 60864,
+  "versionName": "0.2.4-alpha",
+  "versionCode": 15,
+  "sha256": "63129a64588c02e7f295b2956a251c29ee9e3b83a73962fad2cbd892fc24257b",
+  "size": 61300,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Temperature toggle uses the Davis THW (temperature-humidity-wind) index as requested; no solar-radiation adjustment. The labeled wind chill/heat index fallback handles unavailable THW data."
+  "notes": "Ask for explicit confirmation before disabling WeatherLink Cloud history and removing saved API credentials and cached cloud archive data. Cancel leaves the cloud configuration and archive intact, and the setup dialog open. Live/local data is unaffected."
 }
