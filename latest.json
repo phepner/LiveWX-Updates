@@ -1,8 +1,8 @@
 {
-  "versionName": "0.1.2-alpha",
-  "versionCode": 3,
-  "sha256": "63675935da2d29dc98afe0279dd4a69c6d74459a75cc75e99396655d1c61383c",
-  "size": 37696,
+  "versionName": "0.1.4-alpha",
+  "versionCode": 5,
+  "sha256": "b8a49ff5119a131e74628c9fb5acee65da3a34baa1d25050c63a441d6dc6cd32",
+  "size": 39732,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "First permanently signed release. Adds in-app update checks with verified APK download, signature verification, Android installer integration, and a public binary-only update feed. WeatherLink connection logic is unchanged."
+  "notes": "Show the installed version beside LiveWX, display a one-time confirmation after an upgrade, and silently check for newer releases when opening the app. The manual update check moves into a three-line menu. Weather collection and station configuration are unchanged."
 }
