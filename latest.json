@@ -1,8 +1,8 @@
 {
-  "versionName": "0.1.7-alpha",
-  "versionCode": 8,
-  "sha256": "d1bd2b3595ae809c0d64e3d8ec49afca294d589367c4179efaead140520f0b63",
-  "size": 49936,
+  "versionName": "0.1.8-alpha",
+  "versionCode": 9,
+  "sha256": "701c992cbfa0c39cff2633cd43bb1a67d4e8b48c17558f7049a102609751bce9",
+  "size": 53024,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Optional WeatherLink Cloud archive history. Save API credentials encrypted on device, match receiver and transmitter automatically, fetch up to 24 hours, and fill gaps in local wind history with interval-average speed and prevailing direction. Dotted sectors identify archive contribution. Live receiver polling is unchanged."
+  "notes": "Use Davis receiver-calculated 1-, 2-, and 10-minute wind averages directly, shown as a blue average marker independently of the live needle. For 1 hour and 24 hours, show the available archive summaries directly (local sample fallback if unavailable). Avoid querying local history when displaying short-term averages. Store the last matched WeatherLink archive on the phone for immediate reuse while refreshing."
 }
