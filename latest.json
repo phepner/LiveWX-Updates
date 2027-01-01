@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.5-alpha",
-  "versionCode": 16,
-  "sha256": "5027afffc70ec361fb2ea3ecd690e855e0386b44442df3f7c9946ca3752097ac",
-  "size": 66772,
+  "versionName": "0.2.6-alpha",
+  "versionCode": 17,
+  "sha256": "cdf8004fe80c9748cc4fa2bb49d9739d7fda8b7ce283d23e0c10f08262d67349",
+  "size": 67040,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Add five bronze history needles (5, 4, 3, 2 and 1 hours ago) to air/THW temperature, humidity and sea-level pressure. Use existing Davis cloud archive downloads and cached records for on-demand access, with independent one-minute local snapshots when available. Missing observations are omitted. Refresh hourly snapshots at most once per minute during live updates. Rounded adaptive temperature and pressure scales keep trends visible; humidity remains 0\u2013100%. Rain and live wind are unchanged."
+  "notes": "Keep the temperature scale identical when toggling Air Temp and Feels Like. One rounded shared scale covers both live readings and both historical series. Give all three sets of five history needles a clearer age fade, oldest faintest and newest brightest. Pressure and humidity scales, rain and live wind are unchanged."
 }
