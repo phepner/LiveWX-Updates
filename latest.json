@@ -1,8 +1,8 @@
 {
-  "versionName": "0.1.5-alpha",
-  "versionCode": 6,
-  "sha256": "0cc93939cf2e49cf09118b5120b87338665c86f1c065b32f479c27197acffeed",
+  "versionName": "0.1.6-alpha",
+  "versionCode": 7,
+  "sha256": "802687dcd41f98a15d34060f4773cd7084a072bc5445a7675593c3fde4411fed",
   "size": 41200,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Add Exit to the three-line menu. Exit closes the task, stops weather polling, multicast discovery, UDP and HTTP work, cancels update activity and closes the local history database without deleting data."
+  "notes": "Test release for the automatic update-available notification on startup. No changes to weather collection, app functionality, or saved data."
 }
