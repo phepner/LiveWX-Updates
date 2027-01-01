@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.11-alpha",
-  "versionCode": 22,
-  "sha256": "511095a5883f974034129b0f924bde1979c3e7a4032497a0309a8d583e54ba27",
-  "size": 75912,
+  "versionName": "0.2.12-alpha",
+  "versionCode": 23,
+  "sha256": "0ae776ced8096c30857e38250353b0ddb7bfaf3b3a6c2fbe05ad1522981fb39c",
+  "size": 76084,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Enlarge live wind speed and direction readings in both instrument sizes. Stack the sunrise and sunset times alongside the small horizon sun icon, with moon phase below. Replace the temperature toggle with two compact stacked Air temp and Feels like buttons; the muted green selected mode is explicit, and the gauge heading and shared scale remain correct."
+  "notes": "Increase the live wind speed, direction and gust values to the same larger font size, with three aligned columns in both wind gauge sizes. Fit oversized values using a single shared size to avoid overlap. Retain the wind rose, live stream, all settings and temperature controls."
 }
