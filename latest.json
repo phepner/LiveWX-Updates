@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.12-alpha",
-  "versionCode": 23,
-  "sha256": "0ae776ced8096c30857e38250353b0ddb7bfaf3b3a6c2fbe05ad1522981fb39c",
-  "size": 76084,
+  "versionName": "0.2.13-alpha",
+  "versionCode": 24,
+  "sha256": "83e1f8e8a2005e3683698d0416f2394ff5453e2707dd46dc82848df30017a78a",
+  "size": 78112,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Increase the live wind speed, direction and gust values to the same larger font size, with three aligned columns in both wind gauge sizes. Fit oversized values using a single shared size to avoid overlap. Retain the wind rose, live stream, all settings and temperature controls."
+  "notes": "Long-press any compact gauge to drag a translucent ghost preview over another compact gauge and swap their positions. Highlight valid drop targets, dim the source during dragging, and cancel cleanly outside the compact tiles. Preserve normal tap-to-promote behavior, temperature buttons and saved gauge order across app exits and updates."
 }
