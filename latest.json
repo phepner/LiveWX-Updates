@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.14-alpha",
-  "versionCode": 25,
-  "sha256": "6690e80e9c0c737fb33442b478c2af2d45f3bfa7f7caf90442579ef8e0b26b6b",
-  "size": 86468,
+  "versionName": "0.2.15-alpha",
+  "versionCode": 26,
+  "sha256": "9432fe929ff116b9e216d1cdc2776e76aa58ae1c1ec6b5203cd2a6f91fb79ecb",
+  "size": 90920,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Add a persistent Local/NOAA dashboard source toggle and optional NOAA station ID. Use the saved WeatherLink location for automatic nearby station discovery, then refresh NWS public observations every five minutes while selected with station ID and actual observation age. Keep local monitoring, history and NOAA history separate. NOAA wind roses count observed samples, hourly needles use reported observations, and precipitation is labeled as a one-hour total."
+  "notes": "Add a nearby NWS station picker with station names, IDs, approximate distances and nearest-first ordering. Choose a station or automatic selection, retain manual ID entry, and remember the selection. Cache the public directory for 30 minutes and request observations only for the chosen station."
 }
