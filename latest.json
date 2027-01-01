@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.1-alpha",
-  "versionCode": 12,
-  "sha256": "b507c9294e8256d1d0973b9d1e8247f5e2bc2bef42a980d710e4673df0996fc0",
-  "size": 59492,
+  "versionName": "0.2.3-alpha",
+  "versionCode": 14,
+  "sha256": "f5948d9b850481b09bbdc764765c00ad9b3225521a4d967fd3bd2b9ec6f3bae1",
+  "size": 60864,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Tap any compact gauge to swap it with the large instrument. Preserve the order across restarts, and keep a compact wind rose and live needle when wind is in a small slot. Only wind uses the rapid UDP readings; rain, temperature, humidity and pressure use HTTP observations and redraw only when their displayed values change."
+  "notes": "Temperature toggle uses the Davis THW (temperature-humidity-wind) index as requested; no solar-radiation adjustment. The labeled wind chill/heat index fallback handles unavailable THW data."
 }
