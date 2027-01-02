@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.32-alpha",
-  "versionCode": 43,
-  "sha256": "571daa79b100945e3be888d90dabd537713583a39286994c8267c03e03f1a123",
-  "size": 104572,
+  "versionName": "0.2.33-alpha",
+  "versionCode": 44,
+  "sha256": "843d46e99447110260bade34cf8fedc60c073ddd105cf3b2fbcff92f65aa9f2d",
+  "size": 104584,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Restore a sky-blue launcher icon background without changing the wind glyph. Enlarge LiveWX in the header and combine MY WX/NOAA and the small, muted, single-line connection status in one full-height source button. Rename Station to Local station, add an inactive Weather.com data entry immediately after NOAA station, and place About above Exit with a native group divider on Android 9 and newer. Preserve all source switching, connection diagnostics, history, gauge layout and saved settings."
+  "notes": "Rename the personal station source button to LOCAL WX to match Local station in the menu. Update its accessibility description; local Wi-Fi and cloud failover, NOAA switching, history and saved settings are unchanged."
 }
