@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.26-alpha",
-  "versionCode": 37,
-  "sha256": "2514238eb36b052bdb21b5ac40e802b1f9b0e4c30772c6a626385275434aa019",
-  "size": 101716,
+  "versionName": "0.2.27-alpha",
+  "versionCode": 38,
+  "sha256": "a6f229d6ba70add523b4a714e84ddcb01ec0d487bd6896f7727e09596f9c3964",
+  "size": 101732,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Show air temperature and feels-like temperature simultaneously on one analog instrument, with side-by-side blue air and warm-orange feels-like readouts matching their needles. Distinguish coincident readings with a shorter, narrower feels-like needle on the same bearing. Show both color-matched fading historical series and retain the shared adaptive scale, dew point and reported apparent-temperature index. Remove temperature toggle buttons and retire the obsolete setting; all five instruments retain the uniform dial geometry."
+  "notes": "Reduce live measurement value fonts to 75% of their previous rendered sizes on all five instruments in both tile sizes. Keep dial geometry, labels, colors, history needles, missing-data legibility and weather data unchanged."
 }
