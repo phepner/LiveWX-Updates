@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.25-alpha",
-  "versionCode": 36,
-  "sha256": "708b40a1ed5267164f4e618b0db73e55b090b05763c9fc5f62a8c4de3f870d40",
-  "size": 102328,
+  "versionName": "0.2.26-alpha",
+  "versionCode": 37,
+  "sha256": "2514238eb36b052bdb21b5ac40e802b1f9b0e4c30772c6a626385275434aa019",
+  "size": 101716,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Move wind rose controls to the Wind rose selection menu dialog. Offer rolling 3, 6, 12 and 24-hour intervals, default 6 hours while preserving an existing 24-hour selection. Persist the duration and show a muted \u201c6-hour history\u201d style footer on the wind tile in either size. Remove the dashboard buttons and use a shared dial center, radius and tile coordinate system for all five measurements, so changes of the large instrument keep the circle the same size. The live wind needle, common history speed scale and data sources remain unchanged."
+  "notes": "Show air temperature and feels-like temperature simultaneously on one analog instrument, with side-by-side blue air and warm-orange feels-like readouts matching their needles. Distinguish coincident readings with a shorter, narrower feels-like needle on the same bearing. Show both color-matched fading historical series and retain the shared adaptive scale, dew point and reported apparent-temperature index. Remove temperature toggle buttons and retire the obsolete setting; all five instruments retain the uniform dial geometry."
 }
