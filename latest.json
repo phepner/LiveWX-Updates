@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.35-alpha",
-  "versionCode": 46,
-  "sha256": "deb352ecb04baa05f7f0da27e0f7ecde8f1f83808bf6e12dd89dbc9062cbff7d",
-  "size": 106164,
+  "versionName": "0.2.37-alpha",
+  "versionCode": 48,
+  "sha256": "d985dc7d0becb5c9cb5367a2e1cc1bf8bd886b51be3a5310c6e5858a7fd678bf",
+  "size": 117272,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Prevent expired NOAA cache data from displaying when opening the dashboard, switching sources, or waiting on a new refresh. Only show a cached successful download less than five minutes old and a station observation less than two hours old. Otherwise clear the gauges and show Waiting on update, No recent report or Update unavailable; retain the true observation age and fetch diagnostics separately. Prioritize an expired cache when NOAA is selected, with a 30-second anti-repeat guard. Preserve independent local monitoring and the normal five-minute NOAA refresh cadence."
+  "notes": "Provide three NOAA station selection methods: optional approximate phone location, saved WeatherLink location, or manual station ID. Phone location is requested only after a user chooses it, rounded before requesting the nearby NWS station list, and never persisted as a phone location. Automatic nearest mode checks on app opening with a short foreground-return throttle and remembers the last station if location is unavailable; selecting a specific station pins it. No precise or background location permission. NOAA sunrise/sunset uses the selected public station metadata without delaying observations. Preserve independent Davis monitoring and five-minute NOAA refreshes. Add privacy policy text to About."
 }
