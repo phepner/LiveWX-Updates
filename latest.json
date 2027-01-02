@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.27-alpha",
-  "versionCode": 38,
-  "sha256": "a6f229d6ba70add523b4a714e84ddcb01ec0d487bd6896f7727e09596f9c3964",
-  "size": 101732,
+  "versionName": "0.2.31-alpha",
+  "versionCode": 42,
+  "sha256": "bc7280b08ce3346d601af852535c42c81e526cb05c2fd62107c30c7909f1601d",
+  "size": 103940,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Reduce live measurement value fonts to 75% of their previous rendered sizes on all five instruments in both tile sizes. Keep dial geometry, labels, colors, history needles, missing-data legibility and weather data unchanged."
+  "notes": "Use the familiar notification wind-blowing glyph as the Android home-screen/app-drawer icon, with LiveWX's dark panel background, centered adaptive-icon foreground and support for themed icons. Includes the four-section header, concise LIVE status, and About at the bottom with the installed version, Connection details and History details."
 }
