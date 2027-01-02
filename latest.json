@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.38-alpha",
-  "versionCode": 49,
-  "sha256": "a2b9fe61e7ee5fdb96d42f6a2554e79b0773bd8b5a37b7882e05c1a6d15215f0",
-  "size": 2085722,
+  "versionName": "0.2.40-alpha",
+  "versionCode": 51,
+  "sha256": "badbba3b18b7a36b4ef43bb0df9fbe09a1142bb5bb7b55a69da1f98220c83451",
+  "size": 2091730,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Prompt for NOAA station setup on opening or switching to NOAA when no station is configured. Distinguish Select station from missing or outdated station reports, and preserve previously configured stations. Request a one-shot approximate phone location via Google Play services with native Android network/fused and recent-cache fallback, separate timeouts and cancellation. Show actionable failure reasons, retry/settings options and provider diagnostics without logging raw phone coordinates. Keep coarse-only foreground permission, five-minute NOAA updates and independent local monitoring."
+  "notes": "Includes 0.2.39-alpha NOAA age, latest-observation priority, aviation fallback, foreground location retry and Copy diagnostics. Also allow best-effort five-minute NOAA current-only polling for a resolved station while Android keeps LiveWX running in the background. No new foreground service, alarms, wake lock, background location or history downloads are initiated for those background checks. Reopening/foreground return immediately checks current observations and history; Exit and Activity destruction cancel polling."
 }
