@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.19-alpha",
-  "versionCode": 30,
-  "sha256": "e6e1ca92f38be82b4e7412a2beccea3a57f6a78c025cf3c1a31a90d8ebecc137",
-  "size": 93888,
+  "versionName": "0.2.20-alpha",
+  "versionCode": 31,
+  "sha256": "820177e685fd3ef2436af0dc51c7679d5fe6b00b56744f3ce8896d884b535a33",
+  "size": 98996,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Make the header connection status informational only, removing the duplicate tap-to-open connection diagnostics link and its accessibility hints. Keep Connection details in the menu and the Local/NOAA source selector interactive."
+  "notes": "Automatically switch the Davis dashboard to WeatherLink Cloud current conditions when the local receiver becomes unavailable, using the remembered receiver and existing encrypted API credentials. Poll cloud every 30 seconds while needed; show the observation age and stale status, retain archive-based history, and return to fast local monitoring when reception recovers. NOAA remains separately selectable. Open the app once on home Wi-Fi after updating to remember the receiver. Cloud fallback does not count remote observations as 2.5-second history."
 }
