@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.34-alpha",
-  "versionCode": 45,
-  "sha256": "d524f72a7b89c1654eadf760670c59445e67900748f903c87f5664fd87e5b821",
-  "size": 105688,
+  "versionName": "0.2.35-alpha",
+  "versionCode": 46,
+  "sha256": "deb352ecb04baa05f7f0da27e0f7ecde8f1f83808bf6e12dd89dbc9062cbff7d",
+  "size": 106164,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Prioritize the selected source on launch. Prefetch NOAA in the background only after the local dashboard displays its first reading (or a 30-second fallback if unavailable), then refresh every five minutes while the dashboard is open, independent of source selection. Use the cached NOAA batch on switching without duplicate refreshes; preserve independent local monitoring and stop NOAA requests when the dashboard is backgrounded or closed. Show the last successful NOAA request separately from observation age in connection details. Add a reusable foreground refresh policy for future Weather.com integration, without enabling its placeholder."
+  "notes": "Prevent expired NOAA cache data from displaying when opening the dashboard, switching sources, or waiting on a new refresh. Only show a cached successful download less than five minutes old and a station observation less than two hours old. Otherwise clear the gauges and show Waiting on update, No recent report or Update unavailable; retain the true observation age and fetch diagnostics separately. Prioritize an expired cache when NOAA is selected, with a 30-second anti-repeat guard. Preserve independent local monitoring and the normal five-minute NOAA refresh cadence."
 }
