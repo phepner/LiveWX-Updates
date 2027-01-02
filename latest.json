@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.24-alpha",
-  "versionCode": 35,
-  "sha256": "0141c6b7f5969c02cae35fc9113dddb0a3b1fe7237abbeac04b47335c7a73fc1",
+  "versionName": "0.2.25-alpha",
+  "versionCode": 36,
+  "sha256": "708b40a1ed5267164f4e618b0db73e55b090b05763c9fc5f62a8c4de3f870d40",
   "size": 102328,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Use MY WX for the personal station source and simplify the visible DAVIS CLOUD connection label to CLOUD, with the actual observation age and stale indicator retained. WeatherLink remains identified in connection details; automatic switching is unchanged."
+  "notes": "Move wind rose controls to the Wind rose selection menu dialog. Offer rolling 3, 6, 12 and 24-hour intervals, default 6 hours while preserving an existing 24-hour selection. Persist the duration and show a muted \u201c6-hour history\u201d style footer on the wind tile in either size. Remove the dashboard buttons and use a shared dial center, radius and tile coordinate system for all five measurements, so changes of the large instrument keep the circle the same size. The live wind needle, common history speed scale and data sources remain unchanged."
 }
