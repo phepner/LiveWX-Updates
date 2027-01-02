@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.21-alpha",
-  "versionCode": 32,
-  "sha256": "e27ce97782e542a9e317d10b7654ad5db41dd4661e84c332d363a92b69dcc293",
-  "size": 101272,
+  "versionName": "0.2.22-alpha",
+  "versionCode": 33,
+  "sha256": "266b6679a53cc27838ef3d4043f67eebf805360f99e7cb500f6aa992c7793785",
+  "size": 102316,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "When wind speed is calm, retain the last genuinely measured directional bearing as a subdued compass needle, with Calm and a Last bearing label. Restore the previous bearing from saved station-specific measurements, including existing local wind history, and keep NOAA and Davis identities separate. Missing wind readings remain missing, and calm samples never acquire an artificial direction in wind-rose history."
+  "notes": "Use a traditional fixed 28\u201331 inHg pressure dial with tenth-inch ticks and half-inch labels. Show \u2191 Rising, \u2193 Falling, \u2192 Steady or an unavailable tendency instead of the numeric trend; NOAA uses the same pressure reference across a three-hour comparison when observations permit. Pressure has five fading needles at 24, 12, 6, 3 and 1 hours ago; temperature and humidity retain their six hourly needles. Retain 25 hours of gauge data and recover older pressure archive samples where available."
 }
