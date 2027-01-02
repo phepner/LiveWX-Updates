@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.31-alpha",
-  "versionCode": 42,
-  "sha256": "bc7280b08ce3346d601af852535c42c81e526cb05c2fd62107c30c7909f1601d",
-  "size": 103940,
+  "versionName": "0.2.32-alpha",
+  "versionCode": 43,
+  "sha256": "571daa79b100945e3be888d90dabd537713583a39286994c8267c03e03f1a123",
+  "size": 104572,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Use the familiar notification wind-blowing glyph as the Android home-screen/app-drawer icon, with LiveWX's dark panel background, centered adaptive-icon foreground and support for themed icons. Includes the four-section header, concise LIVE status, and About at the bottom with the installed version, Connection details and History details."
+  "notes": "Restore a sky-blue launcher icon background without changing the wind glyph. Enlarge LiveWX in the header and combine MY WX/NOAA and the small, muted, single-line connection status in one full-height source button. Rename Station to Local station, add an inactive Weather.com data entry immediately after NOAA station, and place About above Exit with a native group divider on Android 9 and newer. Preserve all source switching, connection diagnostics, history, gauge layout and saved settings."
 }
