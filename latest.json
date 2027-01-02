@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.22-alpha",
-  "versionCode": 33,
-  "sha256": "266b6679a53cc27838ef3d4043f67eebf805360f99e7cb500f6aa992c7793785",
-  "size": 102316,
+  "versionName": "0.2.24-alpha",
+  "versionCode": 35,
+  "sha256": "0141c6b7f5969c02cae35fc9113dddb0a3b1fe7237abbeac04b47335c7a73fc1",
+  "size": 102328,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Use a traditional fixed 28\u201331 inHg pressure dial with tenth-inch ticks and half-inch labels. Show \u2191 Rising, \u2193 Falling, \u2192 Steady or an unavailable tendency instead of the numeric trend; NOAA uses the same pressure reference across a three-hour comparison when observations permit. Pressure has five fading needles at 24, 12, 6, 3 and 1 hours ago; temperature and humidity retain their six hourly needles. Retain 25 hours of gauge data and recover older pressure archive samples where available."
+  "notes": "Use MY WX for the personal station source and simplify the visible DAVIS CLOUD connection label to CLOUD, with the actual observation age and stale indicator retained. WeatherLink remains identified in connection details; automatic switching is unchanged."
 }
