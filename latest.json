@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.20-alpha",
-  "versionCode": 31,
-  "sha256": "820177e685fd3ef2436af0dc51c7679d5fe6b00b56744f3ce8896d884b535a33",
-  "size": 98996,
+  "versionName": "0.2.21-alpha",
+  "versionCode": 32,
+  "sha256": "e27ce97782e542a9e317d10b7654ad5db41dd4661e84c332d363a92b69dcc293",
+  "size": 101272,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Automatically switch the Davis dashboard to WeatherLink Cloud current conditions when the local receiver becomes unavailable, using the remembered receiver and existing encrypted API credentials. Poll cloud every 30 seconds while needed; show the observation age and stale status, retain archive-based history, and return to fast local monitoring when reception recovers. NOAA remains separately selectable. Open the app once on home Wi-Fi after updating to remember the receiver. Cloud fallback does not count remote observations as 2.5-second history."
+  "notes": "When wind speed is calm, retain the last genuinely measured directional bearing as a subdued compass needle, with Calm and a Last bearing label. Restore the previous bearing from saved station-specific measurements, including existing local wind history, and keep NOAA and Davis identities separate. Missing wind readings remain missing, and calm samples never acquire an artificial direction in wind-rose history."
 }
