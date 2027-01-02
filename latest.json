@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.37-alpha",
-  "versionCode": 48,
-  "sha256": "d985dc7d0becb5c9cb5367a2e1cc1bf8bd886b51be3a5310c6e5858a7fd678bf",
-  "size": 117272,
+  "versionName": "0.2.38-alpha",
+  "versionCode": 49,
+  "sha256": "a2b9fe61e7ee5fdb96d42f6a2554e79b0773bd8b5a37b7882e05c1a6d15215f0",
+  "size": 2085722,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Provide three NOAA station selection methods: optional approximate phone location, saved WeatherLink location, or manual station ID. Phone location is requested only after a user chooses it, rounded before requesting the nearby NWS station list, and never persisted as a phone location. Automatic nearest mode checks on app opening with a short foreground-return throttle and remembers the last station if location is unavailable; selecting a specific station pins it. No precise or background location permission. NOAA sunrise/sunset uses the selected public station metadata without delaying observations. Preserve independent Davis monitoring and five-minute NOAA refreshes. Add privacy policy text to About."
+  "notes": "Prompt for NOAA station setup on opening or switching to NOAA when no station is configured. Distinguish Select station from missing or outdated station reports, and preserve previously configured stations. Request a one-shot approximate phone location via Google Play services with native Android network/fused and recent-cache fallback, separate timeouts and cancellation. Show actionable failure reasons, retry/settings options and provider diagnostics without logging raw phone coordinates. Keep coarse-only foreground permission, five-minute NOAA updates and independent local monitoring."
 }
