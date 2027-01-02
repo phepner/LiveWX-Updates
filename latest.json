@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.41-alpha",
-  "versionCode": 52,
-  "sha256": "2960e75ac9cbf90838bc8319851527905eb1af86f1f03920d009524b8fb08d37",
-  "size": 2109358,
+  "versionName": "0.2.42-alpha",
+  "versionCode": 53,
+  "sha256": "d374c40f37641159ac114456aed7c03a2d44abce82a1933ac8f0cd209b5b82ae",
+  "size": 2110518,
   "signingCertSha256": "e9fb6ad42f7845a8c580eaa47afb1be687aac6957c895e5c2a8cad799d6c856f",
-  "notes": "Add a configured-source-only dashboard cycle and WeatherLink station setup with authenticated owned/shared station directory, name/ID/UUID search, optional approximate nearby sorting on-device, public WeatherLink map link and official demo station. Validate access and current readings before selecting a cloud-only station. Separate CLOUD WX from LOCAL WX (which retains existing automatic local/cloud fallback) and NOAA; no subscription or hardware is needed for NOAA. Refresh selected cloud station on open and switch, every five minutes with background current-only checks where Android allows; fetch archive only when cloud is displayed, and leave unavailable measurements/history missing. Cloud-only station support includes WeatherLink Live, Console and EnviroMonitor/legacy ISS records, subject to station hardware and subscription."
+  "notes": "Label major ticks on the remaining analog instruments: temperature uses round Fahrenheit increments on its existing shared adaptive scale, humidity every 10 percent, and rain every half inch. Both compact and large tiles use the same label placement, exact value-to-angle mapping and typography as the traditional pressure dial. Preserve existing analog dial diameters, wind/pressure markings, data sources, needles and history."
 }
